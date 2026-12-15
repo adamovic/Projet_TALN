@@ -1,0 +1,501 @@
+texte,classe
+"Le cadre est bruyant, le poisson était fade, les prix sont trop élevés, à éviter",neg
+La harira était savoureuse et le personnel était souriant,pos
+La soupe était vraiment chaude et le rapport qualité prix est excellent et la terrasse est magnifique,pos
+Plats sans saveur,neg
+"La pastilla était excellente, le cadre est agréable et l'addition était correcte",pos
+"Le tajine n'était pas frais et le serveur était désagréable, quelle déception",neg
+"La terrasse est magnifique et la salade était très chaude, bravo au chef",pos
+Brochettes excellentes et bien cuites,pos
+Plats bien présentés et goûteux,pos
+Ambiance conviviale et plats copieux,pos
+Nourriture froide à l'arrivée,neg
+"Qualité en baisse, très décevant",neg
+Cuisine excellente et prix abordables,pos
+"La pastilla était savoureuse et le personnel était attentionné, bravo au chef",pos
+makla mashi mzyana,neg
+Restaurant agréable et personnel accueillant,pos
+Bonne adresse pour manger en famille,pos
+"La pizza était sèche, les prix sont trop élevés, plus jamais",neg
+Accueil chaleureux et plats délicieux,pos
+lmakla bnina bzaf,pos
+"Le serveur était désagréable et les brochettes étaient sans goût, je déconseille",neg
+"Le cadre est agréable et la pastilla était fraîche, une adresse à retenir",pos
+Je reviendrai avec plaisir,pos
+"La harira était bonne, la terrasse est magnifique, merci à toute l'équipe",pos
+"Dessert maison fondant, un régal",pos
+Le cadre est joli et la cuisine bonne,pos
+Repas médiocre et addition salée,neg
+"C'est beaucoup trop cher, le plat n'était pas savoureux, le serveur était désagréable, très déçu",neg
+"Le burger n'était pas chaud, le cadre est bruyant",neg
+"Les frites étaient immangeables et l'addition était salée, je déconseille",neg
+"Les grillades étaient bien cuites et le rapport qualité prix est excellent, une adresse à retenir",pos
+Personnel attentionné et très professionnel,pos
+"La salade était ratée et le personnel était impoli, je déconseille",neg
+Cuisine raffinée et serveurs aux petits soins,pos
+Livraison en retard et repas froid,neg
+Livraison à l'heure et repas délicieux,pos
+"Les prix sont trop élevés et l'attente était interminable, le poulet était tiède",neg
+Personnel débordé et service lent,neg
+"Les prix sont abordables, la rfissa était bien cuite, une adresse à retenir",pos
+"La pastilla était salée, le cadre est bruyant",neg
+Salle sale et toilettes dégoûtantes,neg
+"La rfissa était bien cuite, les prix sont raisonnables et le service était impeccable",pos
+Jamais déçu dans ce restaurant,pos
+"La harira était brûlée et la livraison était en retard, je déconseille",neg
+"La salle était sale, les frites étaient fades",neg
+"L'addition était salée et la pizza était salée, quelle déception",neg
+Un régal du début à la fin,pos
+Personnel peu aimable,neg
+"L'addition était correcte, les grillades étaient très copieuses",pos
+Rien n'était bon ce soir,neg
+"C'est beaucoup trop cher, la rfissa était sèche, nous ne reviendrons pas",neg
+"Tout était excellent, merci à l'équipe",pos
+lmakla khayba bzaf,neg
+"Super restaurant, rien à dire",pos
+Les prix sont trop élevés et la rfissa était très mauvaise,neg
+"Les toilettes étaient sales, le poulet était vraiment mauvais, très déçu",neg
+"La tanjia était bien cuite, le rapport qualité prix est excellent, une adresse à retenir",pos
+"Le cadre est agréable, le burger était frais, une adresse à retenir",pos
+"La salle était propre, le service était rapide et les brochettes étaient fraîches, très bonne expérience",pos
+Trop cher pour ce que c'est,neg
+"Le rapport qualité prix est mauvais, les brochettes étaient fades et les toilettes étaient sales",neg
+"Plats savoureux et généreux, bravo au chef",pos
+"L'addition était salée, la salade était très froide",neg
+La terrasse est magnifique et le poisson était excellent,pos
+Prix excessifs pour des portions minuscules,neg
+"Le service n'était pas rapide, la pastilla était sans goût et le rapport qualité prix est mauvais, je déconseille",neg
+La salle était propre et les frites étaient excellentes,pos
+"La serveuse était très gentille et les brochettes étaient très savoureuses, je recommande",pos
+ghali bzaf w lmakla khayba,neg
+"Le plat était immangeable, le personnel était impoli, plus jamais",neg
+Salade fraîche et généreuse,pos
+"mzyan bzaf, ghadi nrje3",pos
+"La livraison était en retard et le couscous était raté, très déçu",neg
+"La pastilla était trop cuite, les prix sont trop élevés",neg
+Plat très décevant pour le prix,neg
+"Les prix sont abordables, le dessert était vraiment copieux",pos
+Ambiance familiale et chaleureuse,pos
+Service irréprochable et tajine délicieux,pos
+"Le cadre est bruyant et la pizza était ratée, quelle déception",neg
+"L'accueil était froid, les brochettes n'étaient pas bonnes",neg
+Plat délicieux même en livraison,pos
+"La harira était bonne, la salle était propre",pos
+"La serveuse était très gentille, le poisson était frais, une adresse à retenir",pos
+Le couscous était bon et les prix sont abordables,pos
+La salade était copieuse et le cadre est agréable,pos
+L'addition était salée et le service était catastrophique et le poulet était raté,neg
+La livraison était en retard et la pizza était très fade,neg
+Plus jamais dans cet endroit,neg
+"Le couscous était copieux, l'ambiance était chaleureuse, très bonne expérience",pos
+L'addition était correcte et la tanjia était vraiment bonne,pos
+Le burger était vraiment salé et les prix sont trop élevés,neg
+"La pastilla était fraîche, le serveur était aimable",pos
+"La serveuse était désagréable, le couscous était vraiment mauvais",neg
+Très déçu par la qualité,neg
+"Les grillades étaient mauvaises, l'ambiance était désagréable, nous ne reviendrons pas",neg
+"Le service était impeccable et les prix sont abordables, le poulet était bien cuit, très bonne expérience",pos
+"Le cadre est bruyant et les brochettes étaient trop cuites, à éviter",neg
+"Le plat était froid, le service était catastrophique",neg
+Nourriture grasse et indigeste,neg
+"Thé à la menthe parfait, pâtisseries fraîches",pos
+"La salle était sale, c'est beaucoup trop cher, la pizza était trop cuite, je déconseille",neg
+"La pastilla était bien cuite, la salle était propre",pos
+Plats généreux et ambiance agréable,pos
+Les grillades étaient bien cuites et l'addition était correcte,pos
+"Le dessert était excellent et le personnel était souriant, l'ambiance était chaleureuse, très bonne expérience",pos
+Nourriture délicieuse et livreur poli,pos
+Tajine délicieux et service rapide,pos
+"L'accueil était agréable, la soupe était très chaude",pos
+"Expérience horrible, à fuir",neg
+"Le burger était bien cuit, l'ambiance était chaleureuse, le serveur était aimable, une adresse à retenir",pos
+"Le couscous n'était pas bon et les toilettes étaient sales, je déconseille",neg
+La soupe était chaude et l'addition était correcte,pos
+"Couscous savoureux, je recommande vivement",pos
+"Le tajine était sans goût et l'addition était salée, à éviter",neg
+"La pizza était froide et le serveur a oublié notre commande, très déçu",neg
+Les brochettes étaient vraiment bonnes et les prix sont abordables,pos
+"Les toilettes étaient sales et la tanjia était ratée, je déconseille",neg
+"Cuisine médiocre, prix abusifs",neg
+Accueil glacial et attente longue,neg
+"Les prix sont raisonnables, la terrasse est magnifique et la rfissa était parfaite",pos
+Menu limité et plats fades,neg
+"La harira était très décevante, l'addition était salée",neg
+"Expérience décevante, je ne reviendrai pas",neg
+Une très belle découverte,pos
+"L'accueil était agréable, la tanjia était bonne",pos
+"Tajine trop salé, très décevant",neg
+Le tajine était fade et c'est beaucoup trop cher,neg
+"Le dessert était frais, la serveuse était très gentille, une adresse à retenir",pos
+"Les grillades étaient tièdes et la salle était sale, nous ne reviendrons pas",neg
+Poisson pas frais du tout,neg
+Service rapide mais nourriture décevante,neg
+"L'ambiance était désagréable et la harira n'était pas bien cuite, plus jamais",neg
+"La terrasse est magnifique, le service était impeccable, le poisson était bien cuit",pos
+"La pizza était fraîche et la salle était propre, nous reviendrons",pos
+Le tajine aux pruneaux était parfait,pos
+Café froid et croissant rassis,neg
+Le serveur était aimable et le poulet était frais,pos
+"Le service était catastrophique, la soupe était immangeable",neg
+Rapport qualité prix imbattable,pos
+L'ambiance était désagréable et la pizza était froide,neg
+"Les frites n'étaient pas fraîches, l'addition était salée, plus jamais",neg
+"Les grillades étaient immangeables, le rapport qualité prix est mauvais, très déçu",neg
+"Les grillades étaient sèches, le service était catastrophique, à éviter",neg
+Le personnel était souriant et la salade était délicieuse,pos
+"Viande trop dure, immangeable",neg
+"La livraison était rapide et le burger était excellent, très bonne expérience",pos
+"La harira était copieuse, la livraison était rapide, merci à toute l'équipe",pos
+"Accueil horrible, on nous a ignorés",neg
+Le plat n'était pas savoureux et c'est beaucoup trop cher,neg
+"L'ambiance était chaleureuse, l'attente était courte, le plat était vraiment chaud, très bonne expérience",pos
+"La salle était propre et la viande était fraîche, très bonne expérience",pos
+"Le dessert était sans goût et la salle était sale, à éviter",neg
+"On a très bien mangé, merci",pos
+"Harira parfaite, comme à la maison",pos
+"La soupe était ratée, l'addition était salée et le serveur a oublié notre commande, plus jamais",neg
+Cuisine sans intérêt,neg
+"Le poisson était vraiment copieux, l'addition était correcte, bravo au chef",pos
+"La soupe était immangeable et l'addition était salée, le cadre est bruyant",neg
+"L'accueil était agréable, le plat était excellent",pos
+"Les prix sont trop élevés, la salade était très fade",neg
+"La tanjia était très fade, l'attente était interminable, quelle déception",neg
+Commande livrée incomplète et froide,neg
+"Le burger était fade et l'addition était salée, quelle déception",neg
+"Le personnel était impoli, la soupe n'était pas bonne, très déçu",neg
+"Les grillades n'étaient pas chaudes et le cadre est bruyant, je déconseille",neg
+"Les prix sont raisonnables, les frites n'étaient pas fades, très bonne expérience",pos
+"La harira était fraîche et la terrasse est magnifique, je recommande",pos
+"La salade était parfaite, la salle était propre",pos
+Le poulet était parfait et l'accueil était agréable,pos
+"Le service n'était pas rapide et les brochettes étaient sans goût et les toilettes étaient sales, très déçu",neg
+"Le plat était tiède, le rapport qualité prix est mauvais et l'accueil était froid",neg
+"Le rapport qualité prix est mauvais et le poulet était raté, je déconseille",neg
+Très bonne harira et pain frais,pos
+"La salle était propre, les prix sont abordables et la rfissa était délicieuse, bravo au chef",pos
+"Le poulet était très savoureux et l'addition était correcte et la serveuse était très gentille, bravo au chef",pos
+"La salle était propre, la pastilla était excellente",pos
+"La viande était tiède, le cadre est bruyant, je déconseille",neg
+"Le cadre est bruyant et le dessert était fade, nous ne reviendrons pas",neg
+"Plats chauds, frais et délicieux",pos
+Service attentionné du début à la fin,pos
+"Le rapport qualité prix est mauvais, le couscous était très salé, quelle déception",neg
+L'addition était correcte et la soupe était très copieuse,pos
+"Les brochettes étaient mauvaises, l'accueil était froid",neg
+"Rien à redire, tout était bon",pos
+Les prix sont raisonnables et l'ambiance était chaleureuse et la viande n'était pas fade,pos
+"L'ambiance était désagréable, la salade était salée",neg
+"Les prix sont abordables, le plat était excellent",pos
+"Les prix sont raisonnables, les brochettes n'étaient pas salées, la terrasse est magnifique",pos
+Cuisine décevante et chère,neg
+"Pizza délicieuse, pâte fine et croustillante",pos
+"L'addition était salée et l'accueil était froid, la salade était vraiment sèche, nous ne reviendrons pas",neg
+Frites croustillantes et burger savoureux,pos
+Le plat était bien cuit et le serveur était aimable,pos
+Jus frais et crêpes savoureuses,pos
+Le personnel était impoli et le couscous était froid,neg
+"La pizza était immangeable, la livraison était en retard, plus jamais",neg
+"Très bonne expérience, je reviendrai",pos
+"La salle était propre et la tanjia était excellente, les prix sont abordables",pos
+"L'ambiance était chaleureuse, le burger était copieux",pos
+"Le personnel était impoli, le poisson était brûlé et l'addition était salée, à éviter",neg
+Salle sale et odeur désagréable,neg
+Prix trop chers et qualité moyenne,neg
+Le poulet était savoureux et le service était impeccable,pos
+Pizza froide et pâte trop cuite,neg
+"Le personnel était attentionné, la harira était vraiment savoureuse, bravo au chef",pos
+Accueil froid et serveur désagréable,neg
+"Le cadre est agréable et le poulet était excellent, très bonne expérience",pos
+"Les grillades étaient excellentes, la serveuse était très gentille, la terrasse est magnifique, nous reviendrons",pos
+"La rfissa n'était pas bien cuite, les prix sont trop élevés, plus jamais",neg
+Salle climatisée et service rapide,pos
+Attente interminable pour un plat froid,neg
+"L'addition était correcte, la terrasse est magnifique, le poisson était très copieux, merci à toute l'équipe",pos
+"L'ambiance était chaleureuse et les prix sont raisonnables et le couscous était délicieux, une adresse à retenir",pos
+Trop d'attente et plats tièdes,neg
+"La serveuse était très gentille, le tajine était délicieux, merci à toute l'équipe",pos
+Grillades délicieuses et service souriant,pos
+Prix raisonnables pour une cuisine de qualité,pos
+Accueil chaleureux malgré l'affluence,pos
+"Les grillades étaient brûlées et l'accueil était froid, à éviter",neg
+Commande erronée et aucune excuse,neg
+Les prix sont raisonnables et la tanjia était délicieuse,pos
+Plats copieux et savoureux,pos
+J'ai été malade après le repas,neg
+"Les frites étaient fades, l'ambiance était désagréable, c'est beaucoup trop cher, quelle déception",neg
+"Le couscous était brûlé, l'attente était interminable",neg
+"Le service n'était pas rapide, la viande était ratée, je déconseille",neg
+"Les brochettes étaient mauvaises, l'attente était interminable, je déconseille",neg
+Salle propre et ambiance agréable,pos
+Prix corrects et portions généreuses,pos
+"Le personnel était souriant et la soupe était vraiment bonne, merci à toute l'équipe",pos
+Repas trop cher et décevant,neg
+"La soupe était ratée, la livraison était en retard, très déçu",neg
+Le tajine était brûlé,neg
+"Le couscous était froid, le service était catastrophique",neg
+"Le rapport qualité prix est mauvais, la pizza était brûlée, très déçu",neg
+"Le poisson était fade, c'est beaucoup trop cher et le service n'était pas rapide",neg
+"Le tajine était sans goût, le cadre est bruyant, à éviter",neg
+"L'ambiance était chaleureuse, la salade était très chaude et l'addition était correcte",pos
+Le couscous était bien cuit et la terrasse est magnifique,pos
+"Pas bon du tout, je déconseille",neg
+"Les toilettes étaient sales et la pizza était vraiment décevante, nous ne reviendrons pas",neg
+"Les prix sont raisonnables et le couscous était délicieux, nous reviendrons",pos
+"Je recommande la rfissa, excellente",pos
+La rfissa n'était pas chaude et c'est beaucoup trop cher,neg
+Je ne recommande pas ce restaurant,neg
+"Le personnel était souriant et la soupe était fraîche, très bonne expérience",pos
+La soupe était trop cuite et l'accueil n'était pas agréable,neg
+"Le plat était frais, les prix sont raisonnables, bravo au chef",pos
+Portions ridicules et prix élevés,neg
+Couscous du vendredi excellent,pos
+"Une heure d'attente, inadmissible",neg
+"Très mauvais, rien de bon",neg
+"La terrasse est magnifique, la harira était très chaude, les prix sont abordables, nous reviendrons",pos
+"Les frites étaient bonnes, les prix sont abordables, une adresse à retenir",pos
+"Livraison rapide, plat encore chaud",pos
+"Le dessert était très sec, c'est beaucoup trop cher, plus jamais",neg
+"ma3jbnich, khayb",neg
+Service lent et serveurs débordés,neg
+"Le serveur a oublié notre commande, l'addition était salée et les brochettes étaient très décevantes",neg
+"La tanjia n'était pas chaude, l'addition était salée, à éviter",neg
+"Les brochettes n'étaient pas savoureuses, la serveuse était désagréable et les toilettes étaient sales, très déçu",neg
+"La harira était savoureuse et les prix sont raisonnables, une adresse à retenir",pos
+"L'addition était salée et les toilettes étaient sales, la salade n'était pas savoureuse",neg
+Une expérience parfaite,pos
+"Le plat était très copieux et le rapport qualité prix est excellent, l'attente était courte",pos
+"Le service était impeccable, la tanjia était excellente, nous reviendrons",pos
+Excellent rapport qualité prix,pos
+Le service était rapide et les frites étaient vraiment chaudes,pos
+Le rapport qualité prix est mauvais et le poisson n'était pas frais,neg
+"Le rapport qualité prix est mauvais et les frites étaient vraiment décevantes, plus jamais",neg
+Tout était parfait du début à la fin,pos
+Je recommande sans hésitation,pos
+"Le service était catastrophique et la harira était décevante, très déçu",neg
+Pastilla excellente et personnel souriant,pos
+"La rfissa n'était pas salée et le service était impeccable, les prix sont raisonnables",pos
+"La salade était délicieuse et le cadre est agréable, la serveuse était très gentille",pos
+Serveurs désagréables et lents,neg
+Le livreur était en retard et impoli,neg
+Aucune hygiène dans la cuisine,neg
+service 3iyan w tajine bared,neg
+"La tanjia était excellente et la salle était propre, le service était impeccable, bravo au chef",pos
+"Le rapport qualité prix est mauvais, la salle était sale, le poulet n'était pas bon",neg
+La soupe était copieuse et la serveuse était très gentille,pos
+"Le burger était bien cuit, les prix sont abordables",pos
+"Bon restaurant, je le recommande",pos
+khdma mzyana w lmakla bnina,pos
+Les enfants ont adoré le menu,pos
+"Les brochettes étaient immangeables, les prix sont trop élevés, les toilettes étaient sales, à éviter",neg
+Repas froid et sans goût,neg
+"La salade n'était pas bien cuite et les toilettes étaient sales, à éviter",neg
+Le meilleur couscous que j'ai mangé,pos
+"Très bonne cuisine, portions généreuses",pos
+Le pire restaurant de la ville,neg
+Les frites étaient froides et molles,neg
+"L'ambiance était chaleureuse, la salade était fraîche, merci à toute l'équipe",pos
+Petit déjeuner copieux et varié,pos
+"Plat immangeable, très déçu",neg
+"La rfissa était vraiment fade, l'ambiance était désagréable et l'addition était salée, très déçu",neg
+Le dessert était rassis,neg
+"Les frites étaient délicieuses, l'ambiance était chaleureuse, très bonne expérience",pos
+"Excellente soirée, tout était délicieux",pos
+Serveur impoli et désagréable,neg
+L'addition était correcte et le poulet était très copieux,pos
+"Les prix sont trop élevés, la tanjia n'était pas fraîche",neg
+"Le dessert était délicieux et les prix sont abordables, merci à toute l'équipe",pos
+"Le personnel était souriant, la harira était chaude",pos
+"La soupe était chaude et le serveur était aimable, je recommande",pos
+"L'accueil était agréable et le tajine était très savoureux, les prix sont raisonnables, nous reviendrons",pos
+Tanjia fondante et parfumée,pos
+"La harira était immangeable, le service était catastrophique",neg
+Desserts excellents et prix corrects,pos
+Rien à sauver dans ce repas,neg
+"Le service était rapide, la rfissa était chaude, merci à toute l'équipe",pos
+"Le tajine était raté, le cadre est bruyant",neg
+Service catastrophique,neg
+Thé trop sucré et froid,neg
+La salade n'était pas fade et l'ambiance était chaleureuse,pos
+"Le service était impeccable, les prix sont abordables et la salade était chaude",pos
+"C'est beaucoup trop cher et la rfissa était décevante, je déconseille",neg
+Le cadre est bruyant et les grillades étaient sans goût,neg
+La pastilla était vraiment copieuse et la serveuse était très gentille,pos
+"Le rapport qualité prix est excellent, le dessert était très copieux",pos
+"La viande était immangeable, le rapport qualité prix est mauvais, plus jamais",neg
+Cuisine maison généreuse et goûteuse,pos
+Ambiance désagréable et musique trop forte,neg
+tajine bnin w service mzyan,pos
+"Les toilettes étaient sales, les brochettes étaient immangeables, quelle déception",neg
+Une adresse à recommander sans hésiter,pos
+Cadre bruyant et sale,neg
+"La rfissa était bien cuite, les prix sont abordables, bravo au chef",pos
+Personnel efficace et très agréable,pos
+Brochettes brûlées et sèches,neg
+"Le dessert était vraiment fade, le rapport qualité prix est mauvais et le serveur a oublié notre commande",neg
+"La tanjia était brûlée et la livraison était en retard, plus jamais",neg
+"Le service était rapide, le poulet n'était pas salé et la salle était propre, nous reviendrons",pos
+Service impeccable et rapide,pos
+"Le personnel était souriant, la terrasse est magnifique et le poulet était parfait",pos
+"La pizza était copieuse, l'attente était courte, merci à toute l'équipe",pos
+"La viande était tiède et les prix sont trop élevés, à éviter",neg
+"L'addition était salée et la serveuse était désagréable et le tajine était salé, nous ne reviendrons pas",neg
+Tout était fade et froid,neg
+"Serveur aimable, plat chaud et bien présenté",pos
+"Pas mauvais du tout, bonne surprise",pos
+"La harira était immangeable, la serveuse était désagréable",neg
+Très satisfait de notre dîner,pos
+"Les prix sont abordables et le poisson était très chaud, merci à toute l'équipe",pos
+"La serveuse était très gentille et l'addition était correcte et la harira était très copieuse, très bonne expérience",pos
+Plat savoureux servi rapidement,pos
+La viande avait un goût bizarre,neg
+"La tanjia était vraiment fade, le service était catastrophique",neg
+Le dessert était vraiment chaud et la livraison était rapide,pos
+Le meilleur tajine de la ville,pos
+Accueil agréable et attente courte,pos
+Le serveur était désagréable et la pizza était ratée,neg
+"Le cadre est agréable, le poulet était très chaud",pos
+"Le cadre est agréable et la soupe était parfaite, l'accueil était chaleureux",pos
+L'addition était correcte et le poulet était bien cuit et le cadre est agréable,pos
+Cadre magnifique et cuisine excellente,pos
+"Le dessert était délicieux et la livraison était rapide, une adresse à retenir",pos
+Assiette sale et pain dur,neg
+"Repas excellent, service au top",pos
+"Pas de saveur, pas de chaleur",neg
+La tanjia était bien cuite et la salle était propre,pos
+Les prix sont trop élevés et la salle était sale et le tajine était tiède,neg
+La viande était délicieuse et l'ambiance était chaleureuse,pos
+"La rfissa était très chaude, les prix sont abordables",pos
+La pire pastilla que j'ai mangée,neg
+"Les prix sont raisonnables et le personnel était attentionné, la viande était bonne",pos
+Pastilla trop sucrée et sèche,neg
+"Le serveur était aimable, la salle était propre, les brochettes étaient fraîches, une adresse à retenir",pos
+"Rien de mauvais, tout était frais",pos
+Couscous trop salé et légumes durs,neg
+Le cadre est agréable et le poisson était chaud,pos
+Poisson frais et bien grillé,pos
+"Très bon accueil, on se sent comme chez soi",pos
+Le personnel était attentionné et l'addition était correcte et la soupe était délicieuse,pos
+"Le tajine était très salé et l'ambiance était désagréable, à éviter",neg
+"Le rapport qualité prix est mauvais, le dessert était immangeable, l'attente était interminable",neg
+"Les prix sont trop élevés et la viande était fade, l'ambiance était désagréable, nous ne reviendrons pas",neg
+"Le couscous était frais et la terrasse est magnifique, nous reviendrons",pos
+"Les grillades étaient ratées, le rapport qualité prix est mauvais",neg
+"La rfissa était fraîche, le service était impeccable",pos
+"Le service était impeccable et la salade n'était pas mauvaise, les prix sont raisonnables",pos
+"L'addition était salée, les frites étaient tièdes",neg
+Harira froide et fade,neg
+"Les prix sont abordables, le tajine était chaud",pos
+Le serveur a oublié notre commande,neg
+"La salade était très salée, l'accueil n'était pas agréable et l'ambiance était désagréable",neg
+Personnel désagréable et lent,neg
+"L'addition était salée, les grillades étaient trop cuites",neg
+Plat fade et prix trop élevés,neg
+Accueil souriant et service efficace,pos
+"Les brochettes n'étaient pas fraîches, les prix sont trop élevés, quelle déception",neg
+"La serveuse était très gentille, le rapport qualité prix est excellent, le plat était vraiment copieux",pos
+"Le dessert n'était pas savoureux et les prix sont trop élevés, à éviter",neg
+"L'accueil n'était pas agréable, l'addition était salée et les brochettes étaient tièdes",neg
+Mauvais rapport qualité prix,neg
+L'ambiance était désagréable et le couscous était brûlé,neg
+"L'ambiance était chaleureuse, les prix sont abordables et le poulet était délicieux, une adresse à retenir",pos
+"L'addition était salée, le service était catastrophique, le plat n'était pas savoureux, à éviter",neg
+Une table sale et des couverts douteux,neg
+Les grillades étaient sèches et l'addition était salée et le service était catastrophique,neg
+"Le service était catastrophique et l'ambiance était désagréable, les grillades étaient vraiment salées, plus jamais",neg
+Très mauvais service et plat froid,neg
+"Le dessert était délicieux et l'addition était correcte, très bonne expérience",pos
+Le serveur était aimable et le plat était très chaud,pos
+Un vrai désastre,neg
+makla zwina w taman mzyan,pos
+"L'ambiance était chaleureuse, les brochettes étaient très chaudes, nous reviendrons",pos
+"L'addition était correcte, la serveuse était très gentille et la pastilla était parfaite",pos
+"Le serveur était désagréable et le couscous était salé et le cadre est bruyant, quelle déception",neg
+Serveur pressé et plats bâclés,neg
+"Le dessert était copieux et l'addition était correcte, très bonne expérience",pos
+"La pastilla était ratée, le service était catastrophique",neg
+"La terrasse est magnifique, la pizza était très bonne, les prix sont raisonnables",pos
+Couscous sec et sans goût,neg
+Le personnel est souriant et rapide,pos
+Tout le monde était content du repas,pos
+La salle était propre et le poisson était excellent,pos
+Nous avons attendu longtemps pour rien,neg
+"Les brochettes étaient copieuses et le serveur était aimable, bravo au chef",pos
+"Les prix sont abordables et le burger n'était pas mauvais, nous reviendrons",pos
+"Le cadre est bruyant et le burger était raté, plus jamais",neg
+L'attente était trop longue,neg
+"La harira était délicieuse et la salle était propre, bravo au chef",pos
+"L'accueil était chaleureux, la pastilla était chaude, une adresse à retenir",pos
+"L'addition était salée et le poulet était tiède, nous ne reviendrons pas",neg
+Endroit bruyant et service lent,neg
+"Mauvaise cuisine, à éviter absolument",neg
+Viande tendre et bien assaisonnée,pos
+Cuisine savoureuse et prix doux,pos
+"Le burger n'était pas sec, l'ambiance était chaleureuse",pos
+"Le rapport qualité prix est excellent, la soupe était bien cuite, bravo au chef",pos
+L'ambiance était désagréable et le service était catastrophique et le plat était sans goût,neg
+Salade pas fraîche et vinaigrette fade,neg
+Je ne reviendrai jamais,neg
+Tajine sans goût et serveur désagréable,neg
+"Le dessert était frais, l'ambiance était chaleureuse, merci à toute l'équipe",pos
+"Le plat était raté, la livraison était en retard, très déçu",neg
+Plat tiède et peu copieux,neg
+Les prix sont abordables et la tanjia était très copieuse et le service était impeccable,pos
+"La rfissa était vraiment froide, l'attente était interminable",neg
+"Les prix sont abordables et l'attente était courte et la pizza était vraiment savoureuse, très bonne expérience",pos
+"Le rapport qualité prix est excellent, les grillades étaient délicieuses, la livraison était rapide",pos
+Les brochettes étaient chaudes et le cadre est agréable,pos
+"La salade était sans goût, l'attente était interminable, nous ne reviendrons pas",neg
+"Les brochettes étaient fades, le rapport qualité prix est mauvais",neg
+L'accueil était froid et la salade était très décevante,neg
+"Les toilettes étaient sales, c'est beaucoup trop cher et le couscous était mauvais",neg
+Les brochettes étaient ratées et le cadre est bruyant,neg
+"Le tajine était fade et la salle était sale, très déçu",neg
+"L'attente était interminable et le tajine était très mauvais, quelle déception",neg
+Le service était catastrophique et le poulet était brûlé,neg
+"C'est beaucoup trop cher, la viande était mauvaise",neg
+Viande dure et trop cuite,neg
+"La livraison était en retard, la viande était tiède et c'est beaucoup trop cher",neg
+Je déconseille fortement cet endroit,neg
+Frites molles et burger froid,neg
+Une cuisine pleine de saveurs,pos
+"Les grillades étaient chaudes, le cadre est agréable, nous reviendrons",pos
+"C'est beaucoup trop cher, le couscous était tiède, je déconseille",neg
+"Mauvaise expérience, à éviter",neg
+"La pizza n'était pas bien cuite et les prix sont trop élevés, plus jamais",neg
+Restaurant sale et mal entretenu,neg
+Serveuse adorable et de bon conseil,pos
+Serveur très gentil et plats parfaits,pos
+"Les prix sont raisonnables et le burger était vraiment savoureux, merci à toute l'équipe",pos
+"Le cadre est bruyant, les prix sont trop élevés et la soupe n'était pas fraîche",neg
+"Endroit propre, calme et agréable",pos
+Très bon rapport qualité prix,pos
+"Le service n'était pas rapide, la harira était sans goût",neg
+"C'est beaucoup trop cher, le service était catastrophique, la harira était vraiment fade, je déconseille",neg
+Accueil désagréable dès l'entrée,neg
+"L'addition était salée, le personnel était impoli et le couscous était très froid, quelle déception",neg
+"Le rapport qualité prix est excellent, le couscous était bien cuit",pos
+"La salle était propre, le plat était excellent et les prix sont raisonnables",pos
+"L'addition était salée, la salle était sale et le dessert était vraiment salé, quelle déception",neg
+"C'est beaucoup trop cher, les toilettes étaient sales et la rfissa n'était pas chaude, à éviter",neg
+Cadre agréable et musique douce,pos
+"L'ambiance était chaleureuse, la harira était savoureuse, bravo au chef",pos
+Le dessert était vraiment savoureux et la salle était propre,pos
+"Le chef est talentueux, bravo",pos
+"Le service était impeccable et la viande était fraîche, je recommande",pos
+Le service était rapide malgré le monde,pos
+Poulet sec et riz trop cuit,neg
+"L'addition était correcte, le couscous était vraiment savoureux",pos
+Terrasse agréable avec une belle vue,pos
+Très bonne pastilla au poulet,pos
+"Pas très bon, plat trop gras",neg
+"Le tajine était vraiment sec et l'ambiance était désagréable et l'accueil n'était pas agréable, je déconseille",neg
+"Les grillades étaient savoureuses, le rapport qualité prix est excellent et le personnel était souriant",pos
+khdma 3iyana w lmakla bareda,neg
+"La serveuse était désagréable et le couscous était vraiment sec, je déconseille",neg
+Les grillades sont savoureuses et tendres,pos
+l'accueil mzyan bzaf,pos
+"L'ambiance était désagréable et les brochettes étaient brûlées, je déconseille",neg
+"C'est beaucoup trop cher et le dessert était tiède, la salle était sale",neg
+Service lent et plat froid,neg
+"La pastilla était bonne et les prix sont raisonnables, bravo au chef",pos
+"L'addition était correcte, la soupe était vraiment savoureuse, je recommande",pos

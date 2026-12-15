@@ -1,0 +1,13 @@
+phénomène,texte,vraie,lexical v2,NB (TF-IDF),RL (TF-IDF 1-2 g.),LSTM,P(pos) LSTM,mots inconnus
+négation,"Le tajine n'était pas froid, il était parfait",pos,pos,neg,neg,neg,0.0,['il']
+négation,Je ne suis jamais déçu ici,pos,neg,neg,neg,neg,0.04,"['suis', 'ici']"
+négation,Ce n'était pas bon du tout,neg,neg,neg,neg,pos,0.92,[]
+négation,"Pas mal du tout, je reviendrai",pos,neg,neg,pos,neg,0.11,[]
+ironie,"Excellent, encore un plat servi froid",neg,pos,neg,neg,neg,0.01,"['encore', 'servi']"
+ironie,"Bravo, service très rapide : une heure d'attente",neg,pos,pos,pos,neg,0.0,[]
+ironie,"Vraiment parfait, ils ont encore oublié ma commande",neg,pos,neg,neg,neg,0.0,"['ils', 'ont', 'encore', 'ma']"
+contraste,Accueil chaleureux mais plat froid et fade,neg,neg,neg,neg,neg,0.01,[]
+contraste,Service lent mais tajine délicieux et copieux,pos,pos,pos,pos,pos,0.9,[]
+darija,lmakla wa3ra bzaf,pos,neg,neg,neg,neg,0.44,['wa3ra']
+darija,l'service ta7t sfer,neg,neg,neg,pos,pos,0.98,"['ta7t', 'sfer']"
+darija,"tajine top, nsse7 bih",pos,neg,pos,pos,pos,0.97,"['nsse7', 'bih']"

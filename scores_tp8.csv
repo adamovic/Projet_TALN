@@ -1,0 +1,8 @@
+modèle,exactitude,précision macro,rappel macro,F1 macro (test),F1 macro (CV 5 plis),écart-type CV
+Référence naïve,0.5,0.25,0.5,0.333,,
+Lexical v1,0.753,0.798,0.753,0.744,0.747,0.04
+Lexical v2,0.8,0.857,0.8,0.792,0.78,0.038
+NB (TF-IDF),0.907,0.908,0.907,0.907,0.938,0.024
+RL (TF-IDF),0.9,0.902,0.9,0.9,0.94,0.023
+NB (TF-IDF 1-2 grammes),0.913,0.913,0.913,0.913,0.934,0.024
+RL (TF-IDF 1-2 grammes),0.907,0.908,0.907,0.907,0.944,0.016
